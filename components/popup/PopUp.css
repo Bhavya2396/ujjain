@@ -1,0 +1,90 @@
+.popup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.85);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  backdrop-filter: blur(5px);
+}
+
+.popup-content {
+  background-color: var(--Neutral-10);
+  color: var(--text);
+  padding: 32px;
+  border-radius: 16px;
+  max-width: 450px;
+  width: 90%;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+  border: 1px solid var(--border-stroke);
+  text-align: center;
+}
+
+.popup-content h2 {
+  margin-top: 0;
+  color: var(--accent-blue);
+  font-size: 28px;
+  margin-bottom: 16px;
+}
+
+.popup-content p {
+  margin-bottom: 24px;
+  line-height: 1.6;
+  color: var(--Neutral-80);
+}
+
+.login-form-group {
+  margin-bottom: 24px;
+  text-align: left;
+}
+
+.login-form-group label {
+  display: block;
+  font-weight: 500;
+  margin-bottom: 8px;
+  color: var(--Neutral-90);
+}
+
+.login-form-group input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid var(--border-stroke);
+  background-color: var(--Neutral-5);
+  color: var(--text);
+  font-size: 1rem;
+}
+
+.login-form-group input:focus {
+  outline: none;
+  border-color: var(--accent-blue);
+  box-shadow: 0 0 0 2px rgba(137, 180, 248, 0.3);
+}
+
+.popup-content button {
+  background-color: var(--Blue-500);
+  color: var(--Neutral-5);
+  border: none;
+  padding: 14px 24px;
+  border-radius: 8px;
+  cursor: pointer;
+  width: 100%;
+  font-weight: bold;
+  font-size: 1rem;
+  transition: background-color 0.2s;
+}
+
+.popup-content button:hover {
+  background-color: var(--Blue-400);
+}
+
+.login-error {
+  color: var(--Red-400);
+  font-size: 0.9rem;
+  margin-top: 8px;
+  text-align: left;
+}
